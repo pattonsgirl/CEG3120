@@ -53,14 +53,14 @@
     - RUN
     - CMD 
 
-### Project 0
+### Project 1
 
 - git guide
 - docker guide
 - ssh with different tools (GitHub & AWS)
 
 
-### Project 0.5
+### Project 2
 
 - build instructions for a container
   - git server built into a container
@@ -99,7 +99,7 @@
   - AMIs
   - Volumes
 
-### Project 1
+### Project 3
 
 - Manually creating the resources
   - VPC
@@ -113,7 +113,7 @@
   - using YAML/JSON formatted files
 - Debugging CF Templates
 
-### Project 2
+### Project 4
 
 - Create CloudFormation template
   - should mimic what was manually created
@@ -133,8 +133,16 @@
   - Layer 4 vs Layer 7
 - fault tolerance
 - monitoring
+  - Grafana demo using docker compose files
+- Docker compose files
+  - services (sections)
+  - build (to find Dockerfiles)
+  - ports (host to container)
+  - image (which pre-built image)
+  - volumes (bind mount vs Docker volumes)
+  - `up` and `down`
 
-### Project 3
+### Project 5
 
 - CF Template
   - create one instance with public IP
@@ -158,7 +166,7 @@
 - `git` tags
 - versioning DockerHub images with GitHub Actions
 
-### Project 4
+### Project 6
 
 - use GitHub action to build image on push and push image to DockerHub using semantic versioning
 
@@ -176,7 +184,7 @@
       - creating a service
       - viewing logs
 
-### Project 5
+### Project 7
 
 - use DockerHub or GitHub to send payload with WebHooks
 - configure and run webhook listener on server to process payload deliveries
