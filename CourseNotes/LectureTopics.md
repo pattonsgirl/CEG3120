@@ -485,6 +485,10 @@ Day 36:
 
 Day 37:
 
+Instructor sick - no class
+
+Day 38:
+
 - Payload delivery
 - Play with silly simple script:
     - Don't forget those Security Groups!
@@ -511,4 +515,41 @@ HTTPServer(("0.0.0.0", 4040), Handler).serve_forever()
 
 - Adnanh's webhook *listener*: https://github.com/adnanh/webhook
 
+Day 39:
+
+Project 6/7 workday
+
+Day 40:
+
+- Project 7 flow
+- Get all of Project 6 implemented.
+- Consider *when* DockerHub will have a new *latest* image
+- Server side
+    - build script to pull fresh image and kill old running version - test script
+    - install webhook from Adnanh
+    - configure basic hook that will run script when triggered
+    - don't forget those Security Groups
+    - run webhook application in verbose mode using simple hook configuration
+- Test point
+    - use hook URL from browser - test that hook is triggered and runs script
+- Configure payload sender
+    - contrasting DockerHub with Github
+    - set URL to deliver to
+    - test event types
+    - monitor server side for triggers
+- Configure match rules
+    - secrets
+    - fields in payload that contain best "when" moments
+    - https://github.com/adnanh/webhook/blob/master/docs/Hook-Examples.md#incoming-github-webhook
+    - https://github.com/adnanh/webhook/blob/master/docs/Hook-Rules.md
+
+Day 41:
+
+- Continuing the journey
+- Open demo time
+
+Day 42:
+
+- Review requests
+- Open demo time
 
