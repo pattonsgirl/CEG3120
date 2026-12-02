@@ -5,8 +5,14 @@ You must demonstrate your project implementation **in person**. A booking link w
 For full credit, all of the following must be demonstrated. Partial credit will be evaluated based on your understanding of the issue and amount of time needed to debug / fix.
 
 Observe current state of site running on server, before making a change
-- show the page in the browser
-- show the docker status
+- Web page in the browser
+- docker status (server side)
+
+Have open:
+- GitHub Action tab in repo
+- GitHub webhook tab in repo
+- DockerHub repository page
+- Visible logs for webhook (server side)
 
 1. [ ] making a change to the project file (from your local system)
 2. [ ] `commit` and `push` of the change (from your local system)
